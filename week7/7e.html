@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Methods</title>
+</head>
+<body>
+    <script>
+        var string = "Hello World";
+
+        document.write("Length: " + string.length + "<br>");
+        document.write("Uppercase: " + string.toUpperCase() + "<br>");
+        document.write("Lowercase: " + string.toLowerCase() + "<br>");
+        document.write("Trimmed: '" + str.trim() + "'<br>");
+        document.write("Concatenated with 'World': " + str.trim().concat(" World") + "<br>");
+
+        // 1. indexOf()
+        document.write("Index of 'World': " + string.indexOf("World") + "<br>");
+
+        // 2. includes()
+        document.write("Includes 'Hello': " + string.includes("Hello") + "<br>");
+
+        // 3. slice()
+        document.write("Slice (0, 5): " + string.slice(0, 5) + "<br>");
+
+        // 4. replace()
+        document.write("Replace 'World' with 'JavaScript': " + string.replace("World", "JavaScript") + "<br>");
+
+        // 5. charAt()
+        document.write("Character at index 6: " + string.charAt(6) + "<br>");
+    </script>
+</body>
+</html>
